@@ -1,4 +1,4 @@
-# First Born Story Time
+# FirstOfMany
 
 Free children's Bible story website featuring Pip, Ex-Man, Ocean, Nanna and Koro.
 
@@ -9,7 +9,7 @@ Free children's Bible story website featuring Pip, Ex-Man, Ocean, Nanna and Koro
 
 ## Live Site
 Once GitHub Pages is enabled, visit:
-https://promonz63.github.io/first-born-story-time/
+https://promonz63.github.io/FistOfMany/
 
 ## Enable Free Hosting (30 seconds)
 1. Go to the repository Settings
