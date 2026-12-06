@@ -9,7 +9,7 @@ Free children's Bible story website featuring Peppi, Xmann, Shann, Nana and Koro
 
 ## Live Site
 Once GitHub Pages is enabled, visit:
-https://promonz63.github.io/FistOfMany/
+https://promonz63.github.io/first-born-story-time/
 
 ## Enable Free Hosting (30 seconds)
 1. Go to the repository Settings
