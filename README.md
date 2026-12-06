@@ -1,4 +1,4 @@
-# FirstOfMany
+# first-born-story-time
 
 Free children's Bible story website featuring Pip, Ex-Man, Ocean, Nanna and Koro.
 
